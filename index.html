@@ -5,6 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Property Sales PNG</title>
 <link rel="stylesheet" href="style.css">
+
+<!-- Scoped styling for search and sort controls -->
+<style>
+.search-controls {
+  text-align: center;       /* Center horizontally */
+  margin: 20px 0;           /* Add spacing above and below */
+}
+
+.search-controls input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-right: 10px;
+}
+
+.search-controls button {
+  padding: 10px 16px;
+  background: #0073e6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 5px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.search-controls button:hover {
+  background: #005bb5;
+  transform: translateY(-2px);
+}
+</style>
 </head>
 <body>
 <div class="container">
@@ -21,11 +53,15 @@
 </nav>
 
 <h2 align="center">Search Properties</h2>
-<input type="text" id="searchBox" placeholder="Search by name..." onkeyup="searchProperties()">
+<div class="search-controls">
+  <input type="text" id="searchBox" placeholder="Search by name..." onkeyup="searchProperties()">
+</div>
 
 <h2 align="center">Sort by Price</h2>
-<button onclick="sortProperties('low-high')">Low to High</button>
-<button onclick="sortProperties('high-low')">High to Low</button>
+<div class="search-controls">
+  <button onclick="sortProperties('low-high')">Low to High</button>
+  <button onclick="sortProperties('high-low')">High to Low</button>
+</div>
 
 <div id="results" class="listings-grid"></div>
 
@@ -35,4 +71,5 @@
 </div>
 <script src="script.js"></script>
 </body>
+</html>
 </html>
