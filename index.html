@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Property Sales PNG</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<header>
+  <h1>Welcome to Property Sales PNG</h1>
+</header>
+
+<nav>
+  <a class="button" href="index.html">Home</a>
+  <a class="button" href="listings.html">Listings</a>
+  <a class="button" href="commercial.html">Commercial</a>
+  <a class="button" href="about.html">About Us</a>
+  <a class="button" href="contact.html">Contact Us</a>
+</nav>
+
+<h2 align="center">Search Properties</h2>
+<input type="text" id="searchBox" placeholder="Search by name..." onkeyup="searchProperties()">
+
+<h2 align="center">Sort by Price</h2>
+<button onclick="sortProperties('low-high')">Low to High</button>
+<button onclick="sortProperties('high-low')">High to Low</button>
+
+<div id="results" class="listings-grid"></div>
+
+<footer>
+  <p>&copy; 2026 Property Sales PNG</p>
+</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

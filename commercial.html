@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Commercial Properties</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<header><h1>Commercial Properties</h1></header>
+
+<nav>
+  <a class="button" href="index.html">Home</a>
+  <a class="button" href="listings.html">Listings</a>
+  <a class="button" href="commercial.html">Commercial</a>
+  <a class="button" href="about.html">About Us</a>
+  <a class="button" href="contact.html">Contact Us</a>
+</nav>
+
+<div id="results" class="listings-grid"></div>
+
+<footer><p>&copy; 2026 Property Sales PNG</p></footer>
+</div>
+<script src="script.js"></script>
+<script>
+  window.onload = () => {
+    const commercialProps = properties.filter(p => p.category === "commercial");
+    displayProperties(commercialProps);
+  };
+</script>
+</body>
+</html>
